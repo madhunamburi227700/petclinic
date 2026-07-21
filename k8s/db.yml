@@ -43,6 +43,8 @@ spec:
       containers:
         - image: postgres:17
           name: postgresql
+          securityContext:
+            runAsNonRoot: true
           env:
             - name: POSTGRES_USER
               valueFrom:
