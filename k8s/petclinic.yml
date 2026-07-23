@@ -31,6 +31,8 @@ spec:
       containers:
         - name: workload
           image: dsyer/petclinic
+          securityContext:
+            runAsNonRoot: true
           env:
             - name: SPRING_PROFILES_ACTIVE
               value: postgres
